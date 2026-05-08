@@ -1,3 +1,5 @@
+import { getMonthDays } from "./utils/dateHelpers";
+
 function App() {
   return (
     <>
